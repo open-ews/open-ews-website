@@ -10,7 +10,7 @@
   },
   "dependencies": {
     "@tabler/core": "^1.7.5",
-    "@tabler/icons-webfont": "^3.52.0",
+    "@tabler/icons-webfont": "^3.53.0",
     "astro": "^7.4.13",
     "sass": "^1.108.2"
   },
